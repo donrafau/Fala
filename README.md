@@ -1,2 +1,68 @@
-# Fala
-Fala • Audio switcher for the macOS menu bar. Set separate headphone and microphone priorities, see battery levels and use Click to Chat with Sony WH-1000XM6. Przełączanie wyjścia audio i mikrofonu na Macu, automatyczne priorytety i polskie komunikaty. macOS 26+ · Apple silicon · Polski / English docs.
+<p align="center">
+  <img src="media/fala.png" width="104" alt="Fala app icon">
+</p>
+
+<h1 align="center">Fala for Mac</h1>
+
+<p align="center">
+  <strong>Switch headphones, speakers and microphones from the macOS menu bar.</strong><br>
+  Przełączaj wyjście audio i mikrofon z paska menu na Macu.
+</p>
+
+<p align="center">
+  <a href="https://github.com/donrafau/Fala/releases/download/v1.1.0/Fala-1.1.0-arm64.dmg"><strong>Download Fala 1.1.0 for Mac ↓</strong></a> ·
+  <a href="INSTALL.md">Installation guide</a> · <a href="README.pl.md"><strong>Po polsku</strong></a> · <a href="INSTALACJA.md">Jak zainstalować</a>
+</p>
+
+<p align="center">macOS 26+ · Apple silicon · Polish interface · 5.1 MiB</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="media/panel-dark.png">
+    <img src="media/panel-light.png" alt="Menu bar panel with Sony WH-1000XM6 as output and the MacBook microphone as input" width="294">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="media/chat-dark.png">
+    <img src="media/chat-light.png" alt="Click to Chat settings with Sonora connected and three listening options" width="419">
+  </picture>
+</p>
+
+**Fala** is a menu bar audio switcher for Apple silicon Macs. Listen on Bluetooth headphones while keeping the MacBook microphone, or have a USB microphone take over when you plug it in. Set a separate priority list for each direction. Fala runs locally, without an account or extra audio drivers.
+
+**Po polsku** · Fala wybiera słuchawki, głośniki i mikrofony według Twojej kolejności. Skrótem Click to Chat przyciszysz dźwięk aplikacji i usłyszysz otoczenie. [Opis po polsku](README.pl.md) · [Instalacja](INSTALACJA.md)
+
+## Get started
+
+1. [Download the DMG](https://github.com/donrafau/Fala/releases/download/v1.1.0/Fala-1.1.0-arm64.dmg) and drag **Fala** onto **Aplikacje** (Applications). Eject the disk, then start Fala from Applications.
+2. Click the waveform in the Mac menu bar. Choose a device under **Wyjście** (output) and a microphone under **Wejście** (input).
+3. Open the gear → **Priorytety**. Put your headphones above the speakers. Choose **Po odłączeniu** to switch on disconnect or **Priorytety** to switch back when the headphones reconnect.
+
+> [!IMPORTANT]
+> This build is ad hoc signed and has no Apple notarization. macOS may block the first launch. Check the [SHA-256 checksum](https://github.com/donrafau/Fala/releases/download/v1.1.0/SHA256SUMS.txt) and follow the [step-by-step guide](INSTALL.md) only if you trust the download.
+
+## What you can do
+
+| Task | In Fala |
+| --- | --- |
+| Choose your audio devices | Change the system input and output independently. Adjust volume or mute where the device supports it. |
+| Automate switching | Choose disconnect fallback, priority order, newest connection or manual selection for each direction. |
+| Check the signal | Open a live peak graph beside either slider. Metering stops when the panel closes. |
+| Check headphone batteries | See charge levels when macOS reports them. Hover for available details. |
+| Hear device changes | Choose from 28 built-in Polish prompts or let a Polish macOS voice read custom names. |
+| Set up the menu bar | Follow the system appearance or pick light or dark mode. Optionally start at login. |
+
+## Click to Chat
+
+A short press of a keyboard shortcut can quiet the app mix on your stereo headphones. Hold it to listen just until you release the keys. Choose **Tylko przycisz** to lower playback alone or **Mikrofon MacBooka** to hear the room through the built-in mic. Bluetooth monitoring can introduce a delay.
+
+With **Sony WH-1000XM6**, choose **Otoczenie Sony**. The microphones in the headphones pick up the room while Fala reduces the app mix to 20% of its original amplitude. When you finish, the earlier listening mode returns. The Mac microphone stays out of this path.
+
+[Sonora](https://github.com/donrafau/Sonora) is optional. When both apps run, Sonora controls the headphones and Fala handles the shortcut and audio levels. [Set up both apps](GUIDE.md#sonora)
+
+## Learn more
+
+- [Installation and first launch](INSTALL.md) · [Practical guide and Polish labels](GUIDE.md) · [Screenshot gallery](media/README.md)
+- [Fala 1.1.0 · build 2](https://github.com/donrafau/Fala/releases/tag/v1.1.0) · [Verification and privacy](SECURITY.md) · [Report a problem](https://github.com/donrafau/Fala/issues/new/choose)
+- This repository contains the documentation and screenshots. Get the finished application from **Releases → Assets → Fala-1.1.0-arm64.dmg**. GitHub’s automatic **Source code** archives contain the repository files only.
+
+Fala is independent of Apple and Sony. [Credits](SECURITY.md#credits)
