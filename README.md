@@ -16,6 +16,11 @@
 
 <p align="center">macOS 26+ · Apple silicon · English + Polski · 5.2 MiB</p>
 
+<p align="center"><a href="https://github.com/donrafau/Fala/releases/tag/windows-v1.0.0-preview.1"><strong>Windows 11 x64 · 1.0.0-preview.1 (public test release) ↓</strong></a></p>
+
+> The separate Windows app is unsigned, cross-built and tested in simulation only. Native Windows GUI, installation, COM/audio, TTS, Bluetooth and physical devices remain untested. Sonora Windows integration is not confirmed. Read the PL/EN release notes, first-run guide and checksums; start with the portable ZIP and keep Windows security enabled. The instructions and screenshots below describe the stable macOS app.
+
+
 <p align="center">
   Fala works with <a href="https://github.com/donrafau/Sonora"><strong>Sonora</strong></a> · <a href="GUIDE.md#sonora">Set up both apps</a><br>
   Keep your Sony WH-1000XM6 controls in Sonora and use Fala’s shortcut to hear the room.
