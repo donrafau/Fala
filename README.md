@@ -17,6 +17,11 @@
 <p align="center">macOS 26+ · Apple silicon · Polish interface · 5.1 MiB</p>
 
 <p align="center">
+  Fala works with <a href="https://github.com/donrafau/Sonora"><strong>Sonora</strong></a> · <a href="GUIDE.md#sonora">Set up both apps</a><br>
+  Keep your Sony WH-1000XM6 controls in Sonora and use Fala’s shortcut to hear the room.
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/panel-dark.png">
     <img src="media/panel-light.png" alt="Menu bar panel with Sony WH-1000XM6 as output and the MacBook microphone as input" width="294">
@@ -55,9 +60,13 @@
 
 A short press of a keyboard shortcut can quiet the app mix on your stereo headphones. Hold it to listen just until you release the keys. Choose **Tylko przycisz** to lower playback alone or **Mikrofon MacBooka** to hear the room through the built-in mic. Bluetooth monitoring can introduce a delay.
 
-With **Sony WH-1000XM6**, choose **Otoczenie Sony**. The microphones in the headphones pick up the room while Fala reduces the app mix to 20% of its original amplitude. When you finish, the earlier listening mode returns. The Mac microphone stays out of this path.
+With **Sony WH-1000XM6**, choose **Otoczenie Sony**. The headphones switch to Ambient Sound at 20/20 and pick up the room with their own microphones. Fala reduces the app mix to 20% of its original amplitude. When you finish, the earlier listening mode returns. The Mac microphone stays out of this path.
 
-[Sonora](https://github.com/donrafau/Sonora) is optional. When both apps run, Sonora controls the headphones and Fala handles the shortcut and audio levels. [Set up both apps](GUIDE.md#sonora)
+## Fala + Sonora
+
+[Sonora](https://github.com/donrafau/Sonora) adds noise cancellation, EQ and multipoint controls for your **WH-1000XM6**. Keep it open while you use Click to Chat. Only Sonora sends Bluetooth commands to the headphones when both apps are connected. Fala handles the shortcut, lowers playback and selects your preferred audio devices. Sonora’s call profile takes priority during calls.
+
+Both apps work independently. [Download Sonora](https://github.com/donrafau/Sonora/releases/latest) · [Set up Fala and Sonora](GUIDE.md#sonora)
 
 ## Learn more
 

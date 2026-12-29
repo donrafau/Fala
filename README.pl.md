@@ -17,6 +17,11 @@
 <p align="center">macOS 26+ · Apple silicon · Polski interfejs · 5,1 MiB</p>
 
 <p align="center">
+  Fala współpracuje z <a href="https://github.com/donrafau/Sonora/blob/main/README.pl.md"><strong>Sonorą</strong></a> · <a href="PORADNIK.md#sonora">Jak połączyć aplikacje</a><br>
+  Steruj słuchawkami Sony WH-1000XM6 w Sonorze, a skrótem Fali włączaj odsłuch otoczenia.
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/panel-dark.png">
     <img src="media/panel-light.png" alt="Wyjście na Sony WH-1000XM6 i mikrofon MacBooka w panelu Fali" width="294">
@@ -53,9 +58,13 @@
 
 Naciśnij skrót, żeby przyciszyć dźwięk aplikacji w słuchawkach stereo. Przytrzymaj go, jeśli chcesz słuchać otoczenia tylko do puszczenia klawiszy. Wybierz **Tylko przycisz** lub **Mikrofon MacBooka**. W drugim trybie przy połączeniu Bluetooth możesz słyszeć własny głos z opóźnieniem.
 
-Masz **Sony WH-1000XM6**? Wybierz **Otoczenie Sony**. Dźwięki wokół Ciebie zbiorą mikrofony słuchawek. Fala obniży amplitudę dźwięku aplikacji do 20% i po zakończeniu odsłuchu przywróci poprzedni tryb. Mikrofon MacBooka pozostanie poza tym odsłuchem.
+Masz **Sony WH-1000XM6**? Wybierz **Otoczenie Sony**. Słuchawki włączą tryb otoczenia na poziomie 20/20 i użyją własnych mikrofonów. Fala obniży amplitudę dźwięku aplikacji do 20% i po zakończeniu odsłuchu przywróci poprzedni tryb. Mikrofon MacBooka pozostanie poza tym odsłuchem.
 
-[Sonora](https://github.com/donrafau/Sonora/blob/main/README.pl.md) jest opcjonalna. Gdy obie aplikacje pracują razem, Sonora steruje słuchawkami, a Fala obsługuje skrót i przyciszanie. [Jak połączyć obie aplikacje](PORADNIK.md#sonora)
+## Fala + Sonora
+
+[Sonora](https://github.com/donrafau/Sonora/blob/main/README.pl.md) pozwala sterować redukcją hałasu, korektorem i połączeniami z dwoma urządzeniami na **WH-1000XM6**. Możesz zostawić ją otwartą podczas korzystania z Click to Chat. Tylko Sonora steruje wtedy słuchawkami przez Bluetooth. Fala obsługuje skrót, przycisza dźwięk aplikacji i wybiera urządzenia według Twoich priorytetów. Podczas rozmów pierwszeństwo ma profil Sonory.
+
+Obie aplikacje działają też osobno. [Pobierz Sonorę](https://github.com/donrafau/Sonora/releases/latest) · [Jak połączyć Falę z Sonorą](PORADNIK.md#sonora)
 
 ## Pomoc i pobieranie
 
