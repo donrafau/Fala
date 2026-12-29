@@ -2,6 +2,14 @@
 
 [← Fala](README.pl.md) · [Instalacja](INSTALACJA.md) · [English](GUIDE.md) · [Galeria](media/README.md)
 
+## Język
+
+Kliknij falę na pasku menu, potem koło zębate → **Ogólne** (General) → **Język / Language**. Wybierz **Polski** lub **English**. Panel, menu, ustawienia i informacje o stanie zmienią język od razu. Fala zapisuje wybór na Macu. Możesz go zmienić w każdej chwili.
+
+Przy pierwszej instalacji Fala wybiera pierwszy obsługiwany język z listy macOS. Jeśli nie ma na niej polskiego ani angielskiego, wybiera angielski. Aktualizacja z wersji jednojęzycznej zachowuje polski. Zmiana języka nie wpływa na nazwy urządzeń, skróty, priorytety ani połączenie z Sonorą. Komunikaty głosowe pozostają polskie. O języku systemowych pytań o uprawnienia decyduje macOS.
+
+[Zobacz ustawienie po polsku](media/general-light.png) · [See it in English](media/general-en-light.png)
+
 ## Słuchawki i mikrofon z dwóch różnych urządzeń
 
 Kliknij falę obok zegara. W **Wyjściu** wybierz słuchawki, a w **Wejściu** mikrofon MacBooka lub mikrofon USB. Dzięki temu możesz korzystać ze słuchawek Bluetooth w stereo. Jeśli aplikacja do spotkań ma własną listę urządzeń, wybierz w niej ustawienia systemowe albo wskaż te same urządzenia.

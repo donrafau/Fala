@@ -10,11 +10,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/donrafau/Fala/releases/download/v1.1.0/Fala-1.1.0-arm64.dmg"><strong>Pobierz Falę 1.1.0 na Maca ↓</strong></a> ·
+  <a href="https://github.com/donrafau/Fala/releases/download/v1.2.0/Fala-1.2.0-arm64.dmg"><strong>Pobierz Falę 1.2.0 na Maca ↓</strong></a> ·
   <a href="INSTALACJA.md">Instalacja krok po kroku</a> · <a href="README.md"><strong>English</strong></a>
 </p>
 
-<p align="center">macOS 26+ · Apple silicon · Polski interfejs · 5,1 MiB</p>
+<p align="center">macOS 26+ · Apple silicon · Polski + English · 5,2 MiB</p>
 
 <p align="center">
   Fala współpracuje z <a href="https://github.com/donrafau/Sonora/blob/main/README.pl.md"><strong>Sonorą</strong></a> · <a href="PORADNIK.md#sonora">Jak połączyć aplikacje</a><br>
@@ -28,20 +28,24 @@
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="media/chat-dark.png">
-    <img src="media/chat-light.png" alt="Click to Chat z Sonorą i wybór źródła odsłuchu" width="419">
+    <img src="media/chat-light.png" alt="Click to Chat z Sonorą i wybór źródła odsłuchu" width="376">
   </picture>
 </p>
 
 **Fala** pozwala niezależnie wybrać wyjście dźwięku i mikrofon na Macu. Możesz słuchać przez słuchawki Bluetooth i mówić do mikrofonu MacBooka. Gdy podepniesz mikrofon USB, Fala może od razu go wybrać. Aplikacja działa lokalnie, bez konta i dodatkowych sterowników audio.
 
+## Wybierz język
+
+Kliknij falę, potem koło zębate → **Ogólne** (General) → **Język / Language**. Wybierz **Polski** lub **English**. Interfejs zmieni się od razu, a Fala zapamięta wybór. Nazwy urządzeń i polskie komunikaty głosowe pozostaną bez zmian. [Zobacz ustawienie języka](media/general-light.png)
+
 ## Pierwsze kroki
 
-1. [Pobierz plik DMG](https://github.com/donrafau/Fala/releases/download/v1.1.0/Fala-1.1.0-arm64.dmg) i przeciągnij **Falę** na skrót **Aplikacje**. Wysuń obraz dysku, a potem uruchom Falę z folderu Aplikacje.
+1. [Pobierz plik DMG](https://github.com/donrafau/Fala/releases/download/v1.2.0/Fala-1.2.0-arm64.dmg) i przeciągnij **Falę** na skrót **Aplikacje**. Wysuń obraz dysku, a potem uruchom Falę z folderu Aplikacje.
 2. Kliknij falę na pasku menu. W sekcji **Wyjście** wybierz słuchawki albo głośniki, a w sekcji **Wejście** wybierz mikrofon.
 3. Kliknij koło zębate → **Priorytety**. Przenieś słuchawki nad głośniki. Tryb **Po odłączeniu** wybierze głośniki po utracie słuchawek. Tryb **Priorytety** dodatkowo wróci do słuchawek po ich podłączeniu.
 
 > [!IMPORTANT]
-> To wydanie ma podpis ad hoc i nie przeszło notaryzacji Apple. macOS może zablokować pierwsze uruchomienie. Sprawdź [sumę SHA-256](https://github.com/donrafau/Fala/releases/download/v1.1.0/SHA256SUMS.txt). Jeśli ufasz pobranemu plikowi, skorzystaj z [instrukcji krok po kroku](INSTALACJA.md).
+> To wydanie ma podpis ad hoc i nie przeszło notaryzacji Apple. macOS może zablokować pierwsze uruchomienie. Sprawdź [sumę SHA-256](https://github.com/donrafau/Fala/releases/download/v1.2.0/SHA256SUMS.txt). Jeśli ufasz pobranemu plikowi, skorzystaj z [instrukcji krok po kroku](INSTALACJA.md).
 
 ## Co potrafi Fala
 
@@ -69,7 +73,7 @@ Obie aplikacje działają też osobno. [Pobierz Sonorę](https://github.com/donr
 ## Pomoc i pobieranie
 
 - [Instalacja i pierwsze uruchomienie](INSTALACJA.md) · [Poradnik](PORADNIK.md) · [Galeria](media/README.md)
-- [Fala 1.1.0 · kompilacja 2](https://github.com/donrafau/Fala/releases/tag/v1.1.0) · [Weryfikacja pliku i prywatność](SECURITY.md#polski) · [Zgłoś problem](https://github.com/donrafau/Fala/issues/new/choose)
-- W repozytorium znajdują się instrukcje i zrzuty ekranu. Gotową aplikację pobierzesz z **Releases → Assets → Fala-1.1.0-arm64.dmg**. Automatyczne archiwa GitHuba **Source code** zawierają tylko pliki z repozytorium.
+- [Fala 1.2.0 · kompilacja 3](https://github.com/donrafau/Fala/releases/tag/v1.2.0) · [Weryfikacja pliku i prywatność](SECURITY.md#polski) · [Zgłoś problem](https://github.com/donrafau/Fala/issues/new/choose)
+- W repozytorium znajdują się instrukcje i zrzuty ekranu. Gotową aplikację pobierzesz z **Releases → Assets → Fala-1.2.0-arm64.dmg**. Automatyczne archiwa GitHuba **Source code** zawierają tylko pliki z repozytorium.
 
 Fala jest niezależna od Apple i Sony. [Autorstwo i materiały](SECURITY.md#credits)
