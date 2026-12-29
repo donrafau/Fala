@@ -16,6 +16,11 @@
 
 <p align="center">macOS 26+ · Apple silicon · Polski + English · 5,2 MiB</p>
 
+<p align="center"><a href="https://github.com/donrafau/Fala/releases/tag/windows-v1.0.0-preview.1"><strong>Windows 11 x64 · 1.0.0-preview.1 (publiczne wydanie testowe) ↓</strong></a></p>
+
+> Osobna aplikacja na Windows jest niepodpisana, skompilowana krzyżowo i sprawdzona wyłącznie w symulacji. Natywne GUI Windows, instalacja, COM/audio, TTS, Bluetooth i fizyczne urządzenia nie zostały przetestowane. Nie potwierdzono integracji z Sonorą Windows. Przeczytaj dokumentację PL/EN, instrukcję i sumy kontrolne; zacznij od ZIP-u i zachowaj zabezpieczenia Windows. Poniższe instrukcje i zrzuty dotyczą stabilnej aplikacji macOS.
+
+
 <p align="center">
   Fala współpracuje z <a href="https://github.com/donrafau/Sonora/blob/main/README.pl.md"><strong>Sonorą</strong></a> · <a href="PORADNIK.md#sonora">Jak połączyć aplikacje</a><br>
   Steruj słuchawkami Sony WH-1000XM6 w Sonorze, a skrótem Fali włączaj odsłuch otoczenia.
